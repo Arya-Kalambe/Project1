@@ -39,3 +39,4 @@ Easy to understand sign language
 making it easy to understand and translate
 Easy to understand and translate it into text.
 Everyone has the freedom to understand and speech whicj this project helps to provide it
+Working hard to boost my profile.
