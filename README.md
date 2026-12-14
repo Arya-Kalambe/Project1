@@ -42,3 +42,4 @@ Everyone has the freedom to understand and speech whicj this project helps to pr
 Working hard to boost my profile.
 DISCIPLINE IS THE KEY TO SUCCESS.
 Consistency, discipline and get shit done!
+Need to add at llm snd the api to function properly 
