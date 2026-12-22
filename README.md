@@ -45,3 +45,4 @@ Consistency, discipline and get shit done!
 Need to add at llm snd the api to function properly 
 The project is tey work of my small projects which i have done one by one
 Great start and excited to do more project work!
+Great project to learn about ML models and train then. It was really fun creating my iwn dataset
