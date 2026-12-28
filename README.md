@@ -23,6 +23,8 @@ The system uses **computer vision, hand landmark detection, and machine learning
 * Machine Learning
 * Hand Landmark / Gesture Detection
 * Scikit-learn
+* Matplot lib 
+* Seaborn 
 
 ## 🎯 Project Goal
 
